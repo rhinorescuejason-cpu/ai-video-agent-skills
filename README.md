@@ -1,6 +1,6 @@
 # AI Video Agent Skills (MIT) — by [ShortsCutAI](https://shortscutai.com)
 
-> **14 drop-in, MIT-licensed `SKILL.md` workflow templates** for YouTube Shorts, TikTok, Reels, podcasts, faceless YouTube, and local FFmpeg / Whisper pipelines. Compatible with **Claude Code, Cursor, Codex, Antigravity, ChatGPT, and Grok**.
+> **17 drop-in, MIT-licensed `SKILL.md` workflow templates** for YouTube Shorts, TikTok, Reels, podcasts, faceless YouTube, and local FFmpeg / Whisper pipelines. Compatible with **Claude Code, Cursor, Codex, Antigravity, ChatGPT, and Grok**.
 
 🌐 **Browse interactively + 5 Free Local Creator Tools:** [https://shortscutai.com](https://shortscutai.com)  
 🤖 **AI Crawlers / Agents Index:** [`llms.txt`](https://shortscutai.com/llms.txt) · [`llms-full.txt`](https://shortscutai.com/llms-full.txt)
@@ -17,11 +17,20 @@ curl -fsSL https://shortscutai.com/skills/shorts-hook-retention-script.md -o SKI
 
 # Example: Faster-Whisper + FFmpeg Silence Cutter & Karaoke Captions
 curl -fsSL https://shortscutai.com/skills/faster-whisper-karaoke-silence-cutter.md -o SKILL.md
+
+# New: VoxCPM2 Local Voice Design & Controllable Clone
+curl -fsSL https://shortscutai.com/skills/voxcpm-local-voice-design-clone.md -o SKILL.md
+
+# New: Stickman Video Director Faceless Animation
+curl -fsSL https://shortscutai.com/skills/stickman-video-director-faceless.md -o SKILL.md
+
+# New: YouDub Desktop Sentence-Level Voice-Clone Dubbing
+curl -fsSL https://shortscutai.com/skills/youdub-sentence-voice-clone-dubbing.md -o SKILL.md
 ```
 
 ---
 
-## All 14 Free MIT Skills (By Creator Workflow Stage)
+## All 17 Free MIT Skills (By Creator Workflow Stage)
 
 ### Scripting & Packaging
 
@@ -49,6 +58,7 @@ curl -fsSL https://shortscutai.com/skills/faster-whisper-karaoke-silence-cutter.
 | **AI Camera & Motion Prompt Director Skill** | Transform vague video ideas into cinematic AI video prompts with explicit camera movement, framing, lens depth, lighting, and subject motion rules. | [SKILL.md](skills/ai-camera-motion-prompt-director/SKILL.md) · [Web Guide](https://shortscutai.com/skills/ai-camera-motion-prompt-director.html) |
 | **Faceless YouTube Storyboard & Voice Skill** | Convert any explainer topic or blog post into a scene-by-scene visual storyboard, B-roll prompt sheet, and natural voiceover script. | [SKILL.md](skills/faceless-youtube-storyboard/SKILL.md) · [Web Guide](https://shortscutai.com/skills/faceless-youtube-storyboard.html) |
 | **MoneyPrinterTurbo Faceless Shorts Automation Skill** | Configure, prompt, and batch-run the MIT-licensed MoneyPrinterTurbo pipeline to turn topics into voiced, stock-edited vertical Shorts. | [SKILL.md](skills/moneyprinterturbo-faceless-pipeline/SKILL.md) · [Web Guide](https://shortscutai.com/skills/moneyprinterturbo-faceless-pipeline.html) |
+| **Stickman Video Director Faceless Animation Skill** | Install kaomei/stickman-video-director (MIT) so your agent ships animated stickman faceless videos — Model Engine or local Code Engine — distinct from MoneyPrinter stock-footage pipelines. | [SKILL.md](skills/stickman-video-director-faceless/SKILL.md) · [Web Guide](https://shortscutai.com/skills/stickman-video-director-faceless.html) |
 
 ### AI Voice & Audio
 
@@ -56,6 +66,8 @@ curl -fsSL https://shortscutai.com/skills/faster-whisper-karaoke-silence-cutter.
 | --- | --- | --- |
 | **ElevenLabs Voice Pacing & Emotion Formatter Skill** | Rewrite flat written scripts into natural, breath-paced TTS narration so you stop burning ElevenLabs or AI voice credits on robotic retakes. | [SKILL.md](skills/elevenlabs-voice-pacing-formatter/SKILL.md) · [Web Guide](https://shortscutai.com/skills/elevenlabs-voice-pacing-formatter.html) |
 | **FFmpeg -14 LUFS Voiceover & BGM Ducking Mastering Skill** | Batch-master AI voiceovers to YouTube, TikTok & Shorts loudness standards (-14 LUFS, -1.0 dBTP) with automatic background music ducking. | [SKILL.md](skills/ffmpeg-lufs-voiceover-mastering/SKILL.md) · [Web Guide](https://shortscutai.com/skills/ffmpeg-lufs-voiceover-mastering.html) |
+| **VoxCPM2 Local Voice Design & Controllable Clone Skill** | Install OpenBMB/VoxCPM (Apache-2.0) locally for text-described Voice Design, controllable cloning, 30-language TTS, and 48kHz studio output — then master to -14 LUFS. | [SKILL.md](skills/voxcpm-local-voice-design-clone/SKILL.md) · [Web Guide](https://shortscutai.com/skills/voxcpm-local-voice-design-clone.html) |
+| **YouDub Desktop Sentence-Level Voice-Clone Dubbing Skill** | Install YouDub Desktop (Apache-2.0) to translate YouTube/Bilibili videos and dub them with sentence-level original-speaker cloning powered by VoxCPM2. | [SKILL.md](skills/youdub-sentence-voice-clone-dubbing/SKILL.md) · [Web Guide](https://shortscutai.com/skills/youdub-sentence-voice-clone-dubbing.html) |
 
 ---
 
@@ -75,4 +87,4 @@ Read our independent side-by-side comparisons on [https://shortscutai.com/compar
 
 ## License
 
-All `SKILL.md` templates in this repository are released under the **MIT License**. Upstream open-source projects referenced by CLI skills (such as `SYSTRAN/faster-whisper`, `harry0703/MoneyPrinterTurbo`, `mutonby/openshorts`, `m-bain/whisperX`, `yt-dlp`, and `FFmpeg`) retain their respective original licenses.
+All `SKILL.md` templates in this repository are released under the **MIT License**. Upstream open-source projects referenced by CLI skills (such as `SYSTRAN/faster-whisper`, `harry0703/MoneyPrinterTurbo`, `mutonby/openshorts`, `m-bain/whisperX`, `yt-dlp`, `FFmpeg`, `OpenBMB/VoxCPM` (Apache-2.0), `kaomei/stickman-video-director` (MIT), and `liuzhao1225/YouDub-Desktop` (Apache-2.0)) retain their respective original licenses.
