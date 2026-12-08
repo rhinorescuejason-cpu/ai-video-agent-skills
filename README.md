@@ -1,6 +1,6 @@
 # AI Video Agent Skills (MIT) — by [ShortsCutAI](https://shortscutai.com)
 
-> **12 drop-in, MIT-licensed `SKILL.md` workflow templates** for YouTube Shorts, TikTok, Reels, podcasts, faceless YouTube, and local FFmpeg / Whisper pipelines. Compatible with **Claude Code, Cursor, Codex, Antigravity, ChatGPT, and Grok**.
+> **14 drop-in, MIT-licensed `SKILL.md` workflow templates** for YouTube Shorts, TikTok, Reels, podcasts, faceless YouTube, and local FFmpeg / Whisper pipelines. Compatible with **Claude Code, Cursor, Codex, Antigravity, ChatGPT, and Grok**.
 
 🌐 **Browse interactively + 5 Free Local Creator Tools:** [https://shortscutai.com](https://shortscutai.com)  
 🤖 **AI Crawlers / Agents Index:** [`llms.txt`](https://shortscutai.com/llms.txt) · [`llms-full.txt`](https://shortscutai.com/llms-full.txt)
@@ -21,7 +21,7 @@ curl -fsSL https://shortscutai.com/skills/faster-whisper-karaoke-silence-cutter.
 
 ---
 
-## All 12 Free MIT Skills (By Creator Workflow Stage)
+## All 14 Free MIT Skills (By Creator Workflow Stage)
 
 ### Scripting & Packaging
 
@@ -37,7 +37,9 @@ curl -fsSL https://shortscutai.com/skills/faster-whisper-karaoke-silence-cutter.
 | --- | --- | --- |
 | **Faster-Whisper + FFmpeg Silence Cutter & Karaoke Captions Skill** | Automate dead-air removal (>0.35s pauses) and word-highlighted vertical ASS karaoke captions locally using faster-whisper and FFmpeg. | [SKILL.md](skills/faster-whisper-karaoke-silence-cutter/SKILL.md) · [Web Guide](https://shortscutai.com/skills/faster-whisper-karaoke-silence-cutter.html) |
 | **1-to-10 Podcast & Video Repurposing Engine Skill** | Feed one cleaned long-form video or podcast transcript to produce 3 Shorts hooks, 1 crisp X thread, YouTube chapters, and a pinned comment. | [SKILL.md](skills/one-to-ten-video-repurposing-engine/SKILL.md) · [Web Guide](https://shortscutai.com/skills/one-to-ten-video-repurposing-engine.html) |
+| **OpenShorts (MIT) Self-Hosted Long-to-Shorts Clip Pipeline Skill** | Deploy and operate mutonby/openshorts (MIT) locally via Docker to turn long podcasts and YouTube videos into watermark-free 9:16 Shorts with split-screen framing. | [SKILL.md](skills/openshorts-local-clip-pipeline/SKILL.md) · [Web Guide](https://shortscutai.com/skills/openshorts-local-clip-pipeline.html) |
 | **Podcast-to-Shorts Viral Clip Selector Skill** | Feed any raw podcast, webinar, or YouTube transcript (.srt/.txt) to extract the top 5 standalone vertical clips with exact timestamps and hook edits. | [SKILL.md](skills/podcast-to-shorts-clip-selector/SKILL.md) · [Web Guide](https://shortscutai.com/skills/podcast-to-shorts-clip-selector.html) |
+| **WhisperX Word-Level Alignment & Speaker Diarization Captions Skill** | Generate phoneme-aligned word timestamps and multi-speaker labels (SPEAKER_00 / SPEAKER_01) locally with WhisperX for podcast clips and interviews. | [SKILL.md](skills/whisperx-diarized-captions/SKILL.md) · [Web Guide](https://shortscutai.com/skills/whisperx-diarized-captions.html) |
 | **yt-dlp + Whisper YouTube-to-Shorts Hook Extractor Skill** | Pull subtitles or transcribe any authorized YouTube video locally via yt-dlp + faster-whisper, then auto-select 5 viral Shorts timestamps. | [SKILL.md](skills/yt-dlp-whisper-clip-extractor/SKILL.md) · [Web Guide](https://shortscutai.com/skills/yt-dlp-whisper-clip-extractor.html) |
 
 ### Faceless & AI Video
@@ -73,4 +75,4 @@ Read our independent side-by-side comparisons on [https://shortscutai.com/compar
 
 ## License
 
-All `SKILL.md` templates in this repository are released under the **MIT License**. Upstream open-source projects referenced by CLI skills (such as `SYSTRAN/faster-whisper`, `harry0703/MoneyPrinterTurbo`, `yt-dlp`, and `FFmpeg`) retain their respective original licenses.
+All `SKILL.md` templates in this repository are released under the **MIT License**. Upstream open-source projects referenced by CLI skills (such as `SYSTRAN/faster-whisper`, `harry0703/MoneyPrinterTurbo`, `mutonby/openshorts`, `m-bain/whisperX`, `yt-dlp`, and `FFmpeg`) retain their respective original licenses.
