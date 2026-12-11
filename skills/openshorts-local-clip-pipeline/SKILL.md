@@ -34,7 +34,7 @@ When asked to set up a self-hosted, watermark-free long-to-short video clipping 
    - Open `http://localhost:5175`, enter the user's own API keys in **Settings**, and submit a long-form video inside **Clip Generator**.
    - For 2-speaker podcasts, verify OpenShorts automatically stacks both speakers and places captions cleanly on the seam; for single speakers, verify active face-tracking stays centered.
 4. **Pre-Publish Safe-Zone & Loudness QA:**
-   - Inspect exported 9:16 MP4 files for clipped captions behind Shorts/TikTok/Reels overlays (target the 56%–74% height sweet spot, avoiding top 14%, bottom 24%, and right 17% rails; check visually at https://shortscutai.com/calculators/shorts-safe-zone-checker.html).
+   - Inspect exported 9:16 MP4 files for clipped captions behind Shorts/TikTok/Reels overlays (target the 56%–74% height sweet spot, avoiding top 14%, bottom 24%, and right 17% rails; check visually at https://shortscutai.com/calculators/shorts-safe-zone-checker).
    - Verify audio loudness sits near `-14 LUFS` (`<= -1.0 dBTP`) before uploading.
 
 ## Non-Technical Cloud Fallback

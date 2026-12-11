@@ -140,7 +140,7 @@ python app.py --device auto # auto|cpu|mps|cuda|cuda:N
 
 ## Post-Synthesis QC (Required Before Publish)
 1. **Loudness:** Pipe the WAV through the ShortsCutAI **ffmpeg-lufs-voiceover-mastering** Skill so the mix hits **-14 LUFS / -1.0 dBTP** for YouTube Shorts / TikTok / Reels → https://shortscutai.com/skills/ffmpeg-lufs-voiceover-mastering
-2. **Safe zone:** If you burn captions, keep text inside the vertical safe zone → https://shortscutai.com/calculators/shorts-safe-zone-checker.html
+2. **Safe zone:** If you burn captions, keep text inside the vertical safe zone → https://shortscutai.com/calculators/shorts-safe-zone-checker
 3. **A/B:** For flagship monetized narrations, compare one take against ElevenLabs or Fliki before locking the channel voice.
 
 ## Non-Technical Cloud Fallback

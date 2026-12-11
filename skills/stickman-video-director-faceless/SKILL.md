@@ -92,7 +92,7 @@ Cross-check CTR packaging with https://shortscutai.com/skills/youtube-title-thum
 
 ## QC Checklist
 1. Character consistency across scenes for the chosen style (A1–A9 / B1–B9).
-2. Captions stay inside the vertical safe zone → https://shortscutai.com/calculators/shorts-safe-zone-checker.html
+2. Captions stay inside the vertical safe zone → https://shortscutai.com/calculators/shorts-safe-zone-checker
 3. Voiceover loudness near **-14 LUFS** → https://shortscutai.com/skills/ffmpeg-lufs-voiceover-mastering
 4. Confirm third-party music/SFX stay under their own licenses (upstream MIT does not re-license asset packs).
 

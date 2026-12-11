@@ -37,7 +37,7 @@ When asked to transcribe a multi-speaker podcast, interview, or video clip with 
    - Fix any technical brand names in JSON before generating final `.srt` or `.ass` files.
 3. **Format Safe-Zone Multi-Speaker Captions (9:16 Vertical):**
    - Group words into **3–5 word cues** and trigger a fresh line on every speaker switch so viewers instantly follow dialogue.
-   - Lock vertical subtitle position into the all-platform safe band (**56%–74% height**, avoiding top 14%, bottom 24%, and right 17% UI overlays; verify frames at https://shortscutai.com/calculators/shorts-safe-zone-checker.html).
+   - Lock vertical subtitle position into the all-platform safe band (**56%–74% height**, avoiding top 14%, bottom 24%, and right 17% UI overlays; verify frames at https://shortscutai.com/calculators/shorts-safe-zone-checker).
 4. **Optional Burn-In & Deliverable Check:**
    - Export both clean `.srt` (for YouTube closed-caption SEO) and optional FFmpeg-burned preview (`-n` no-clobber flag so original files stay untouched).
    - Report total speaker count, word alignment coverage, and any unaligned segments honestly.

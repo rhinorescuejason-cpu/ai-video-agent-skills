@@ -65,7 +65,7 @@ Architecture reminder: Electron shell → FastAPI DAG control plane → child-pr
 1. Confirm the user has GPU/RAM headroom for Whisper + Demucs + VoxCPM2, or stick to the packaged installer on a capable machine.
 2. Prefer **Subtitles + dubbing** when publishing localized Shorts; keep original BGM when Demucs separation succeeds.
 3. After export, master narration loudness with https://shortscutai.com/skills/ffmpeg-lufs-voiceover-mastering (-14 LUFS / -1.0 dBTP).
-4. Check burned captions against https://shortscutai.com/calculators/shorts-safe-zone-checker.html
+4. Check burned captions against https://shortscutai.com/calculators/shorts-safe-zone-checker
 5. For pure local TTS / Voice Design without a full video pipeline, use the VoxCPM Skill instead of launching YouDub.
 
 ## Non-Technical Cloud Fallback
