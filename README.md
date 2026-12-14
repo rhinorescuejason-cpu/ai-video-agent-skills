@@ -2,7 +2,7 @@
 
 > **20 drop-in, MIT-licensed `SKILL.md` workflow templates** for local FFmpeg mastering, Whisper/WhisperX captioning & silence removal, OpenShorts clipping, VoxCPM2 local voice cloning, YouDub dubbing, and YouTube Shorts / TikTok / Reels editing. Compatible with **Claude Code (including Claude Opus 5.5), Cursor, Codex, Antigravity, ChatGPT, and Grok**.
 
-🌐 **Browse interactively + 9 Free Local Creator Tools:** [https://shortscutai.com](https://shortscutai.com)  
+🌐 **Browse interactively + 10 Free Local Creator Tools:** [https://shortscutai.com](https://shortscutai.com)  
 🤖 **AI Crawlers / Agents Index:** [`llms.txt`](https://shortscutai.com/llms.txt) · [`llms-full.txt`](https://shortscutai.com/llms-full.txt)
 
 ---
@@ -86,6 +86,7 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 ## Free Zero-Sign-Up Browser Tools on [ShortsCutAI](https://shortscutai.com/calculators/)
 
 - [GPT-6.3 Astra API vs Video SaaS Cost Calculator](https://shortscutai.com/calculators/gpt-6-3-astra-video-cost-calculator) — model the 272K input-token pricing cliff vs monthly clipping/captioning SaaS
+- [AI Voiceover Cost Calculator (ElevenLabs vs Fish Audio vs Fliki)](https://shortscutai.com/calculators/ai-voiceover-cost-calculator) — estimate monthly characters, retake waste, and voice stack costs locally
 - [YouTube Shorts, TikTok & Reels Safe-Zone Checker](https://shortscutai.com/calculators/shorts-safe-zone-checker) — verify captions + export a free 1080×1920 transparent PNG overlay (also dedicated [TikTok](https://shortscutai.com/calculators/tiktok-safe-zone-checker), [Instagram Reels + 4:5 Grid](https://shortscutai.com/calculators/instagram-reels-safe-zone-checker), and [YouTube Shorts](https://shortscutai.com/calculators/youtube-shorts-safe-zone-checker) pages)
 - [YouTube Title & Thumbnail Mobile Previewer](https://shortscutai.com/calculators/youtube-thumbnail-previewer) — test 58-char truncation in Light & Dark mode
 - [Shorts Script Timer & Hook Checker](https://shortscutai.com/calculators/shorts-script-timer) — instant WPM runtime + 3-second hook audit
