@@ -1,6 +1,6 @@
 # AI Video Agent Skills (MIT) — by [ShortsCutAI](https://shortscutai.com)
 
-> **20 drop-in, MIT-licensed `SKILL.md` workflow templates** for local FFmpeg mastering, Whisper/WhisperX captioning & silence removal, OpenShorts clipping, VoxCPM2 local voice cloning, YouDub dubbing, and YouTube Shorts / TikTok / Reels editing. Compatible with **Claude Code (including Claude Opus 5.5), Cursor, Codex, Antigravity, ChatGPT, and Grok**.
+> **21 drop-in, MIT-licensed `SKILL.md` workflow templates** for local FFmpeg mastering, Whisper/WhisperX captioning & silence removal, OpenShorts clipping, VoxCPM2 local voice cloning, YouDub dubbing, and YouTube Shorts / TikTok / Reels editing. Compatible with **Claude Code (including Claude Opus 5.5), Cursor, Codex, Antigravity, ChatGPT, and Grok**.
 
 🌐 **Browse interactively + 10 Free Local Creator Tools:** [https://shortscutai.com](https://shortscutai.com)  
 🤖 **AI Crawlers / Agents Index:** [`llms.txt`](https://shortscutai.com/llms.txt) · [`llms-full.txt`](https://shortscutai.com/llms-full.txt)
@@ -35,11 +35,11 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 | --- | --- | --- |
 | `ffmpeg-lufs-voiceover-mastering` | Two-pass `loudnorm` + `sidechaincompress` BGM ducking on synthetic voice + music stem | Verified **`-14.02 LUFS`** integrated loudness, **`-6.81 dBTP`** true peak, **0** clipped frames; merged upstream into [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/ffmpeg-lufs-voiceover-mastering) (PR #2972) |
 | `faster-whisper-karaoke-silence-cutter` | `silencedetect` (`-35dB / 0.35s`) + `trim`/`atrim`/`concat` with 70ms breath padding on 4.00s clip | Trimmed to **`3.20s`** with **0** remaining gaps `>0.35s`; auto-checks `libass` and falls back cleanly to a 9:16 safe-zone `.ass` karaoke sidecar when host FFmpeg lacks `libass` |
-| Commercial-Safe Upstream Hygiene | License audit across all 20 skills | 100% permissive upstream stacks (**MIT / Apache-2.0 / BSD-2-Clause / Unlicense**; AGPL and non-commercial weights excluded) |
+| Commercial-Safe Upstream Hygiene | License audit across all 21 skills | Permissive **MIT / Apache-2.0 / BSD-2-Clause / Unlicense** stacks for local CLI skills (optional commercial-tier notes flagged explicitly on frameworks like Remotion; AGPL & non-commercial weights excluded) |
 
 ---
 
-## All 20 Free MIT Skills (By Creator Workflow Stage)
+## All 21 Free MIT Skills (By Creator Workflow Stage)
 
 ### Scripting & Packaging
 
@@ -70,6 +70,7 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 | **Faceless YouTube Storyboard & Voice Skill** | Convert any explainer topic or blog post into a scene-by-scene visual storyboard, B-roll prompt sheet, and natural voiceover script. | [SKILL.md](skills/faceless-youtube-storyboard/SKILL.md) · [Web Guide](https://shortscutai.com/skills/faceless-youtube-storyboard) |
 | **HyperFrames (Apache-2.0) Agentic HTML-to-MP4 Video Editor Skill** | Run HeyGen's Apache-2.0 HyperFrames locally with Claude Code, Codex, or CLI to turn HTML, CSS, JavaScript, and media into deterministic MP4 videos—plus 9:16 safe-zone and -14 LUFS QC. | [SKILL.md](skills/hyperframes-agentic-video-editor/SKILL.md) · [Web Guide](https://shortscutai.com/skills/hyperframes-agentic-video-editor) |
 | **MoneyPrinterTurbo Faceless Shorts Automation Skill** | Configure, prompt, and batch-run the MIT-licensed MoneyPrinterTurbo pipeline to turn topics into voiced, stock-edited vertical Shorts. | [SKILL.md](skills/moneyprinterturbo-faceless-pipeline/SKILL.md) · [Web Guide](https://shortscutai.com/skills/moneyprinterturbo-faceless-pipeline) |
+| **Remotion + GPT-6.3 Astra Vertical Shorts Render & Safe-Zone QC Skill** | Guide GPT-6.3 Astra, Codex, or Claude Code to build frame-accurate 1080×1920 Remotion React Shorts timed to voiceover duration—with 9:16 safe-zone margins and -14 LUFS loudness QC. | [SKILL.md](skills/remotion-astra-vertical-shorts-qc/SKILL.md) · [Web Guide](https://shortscutai.com/skills/remotion-astra-vertical-shorts-qc) |
 | **Stickman Video Director Faceless Animation Skill** | Install kaomei/stickman-video-director (MIT) so your agent ships animated stickman faceless videos — Model Engine or local Code Engine — distinct from MoneyPrinter stock-footage pipelines. | [SKILL.md](skills/stickman-video-director-faceless/SKILL.md) · [Web Guide](https://shortscutai.com/skills/stickman-video-director-faceless) |
 
 ### AI Voice & Audio
