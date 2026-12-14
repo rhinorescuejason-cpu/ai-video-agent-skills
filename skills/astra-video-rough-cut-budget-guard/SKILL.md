@@ -1,8 +1,9 @@
 ---
 name: astra-video-rough-cut-budget-guard
-description: Pre-chunk long videos locally with FFmpeg/FFprobe to stay under GPT-6.3 Astra's 272K input-token pricing cliff, enforce bounded Persistent Mode rough-cut EDLs, cut from the master file non-destructively, and verify -14 LUFS & 9:16 safe zones.
+description: Pre-chunk long videos locally with FFmpeg/FFprobe (or the companion astra-video-guard CLI) to stay under GPT-6.3 Astra's 272K input-token pricing cliff, enforce bounded Persistent Mode rough-cut EDLs, cut from the master file non-destructively, and verify -14 LUFS & 9:16 safe zones.
 license: MIT
 upstream_projects:
+  - https://github.com/rhinorescuejason-cpu/astra-video-guard (MIT zero-dependency CLI)
   - https://ffmpeg.org/ (LGPL/GPL CLI invoked locally by user)
 source: https://shortscutai.com/skills/astra-video-rough-cut-budget-guard
 ---
@@ -10,6 +11,8 @@ source: https://shortscutai.com/skills/astra-video-rough-cut-budget-guard
 # GPT-6.3 Astra Video Rough-Cut & 272K Token Budget Guard Skill
 
 When the user wants to analyze raw podcasts, interviews, talking-head recordings, or product demos with **GPT-6.3 Astra** (via Codex, ChatGPT Work, or the OpenAI Responses API) to find viral hooks, flag continuity errors, or assemble a rough cut **without blowing past the 272,000 input-token pricing cliff** (`$8/1M` -> `$16/1M` tiered jump) or burning quota in an unbounded Persistent Mode loop, follow this runbook.
+
+> **Zero-Dependency Companion CLI (MIT):** Prefer 1-line JSON commands (`probe`, `chunk`, `cut`, `qc`) instead of hand-writing FFmpeg flags? Clone https://github.com/rhinorescuejason-cpu/astra-video-guard and run `node ./bin/astra-video-guard.mjs probe input_master.mp4 --json`.
 
 ## Prerequisites & Guardrails (Confirm With User First)
 1. **Local CLI Tools:** Verify `ffmpeg` and `ffprobe` are installed on `PATH`.
