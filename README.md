@@ -97,9 +97,11 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 
 ---
 
-## Prefer Zero-Setup Cloud Tools?
+## Prefer Zero-Setup Cloud Tools or Custom Studio Automation?
 
-Read our independent side-by-side comparisons on [https://shortscutai.com/compare/](https://shortscutai.com/compare/) (Klap vs Vizard, OpusClip vs Submagic, Fish Audio vs ElevenLabs, Fliki vs Pictory, AutoClip vs OpusClip, and more).
+- Read our independent side-by-side comparisons on [https://shortscutai.com/compare/](https://shortscutai.com/compare/) (GPT-6.3 Astra vs Submagic/Klap/Fliki, OpusClip vs Vizard, Fish Audio vs ElevenLabs, and more).
+- Need the full **4K Safe-Zone Overlays + 20 Viral `.ass` Caption Presets + 50 Hooks Pro Pack**? Visit [https://shortscutai.com/pro-pack](https://shortscutai.com/pro-pack).
+- **Agencies & Podcast Studios:** Need a custom local FFmpeg, MCP, or Codex batch video pipeline? Email `hello@shortscutai.com`.
 
 ## License
 
