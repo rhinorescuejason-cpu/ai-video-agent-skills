@@ -3,7 +3,7 @@
 > **21 drop-in, MIT-licensed `SKILL.md` workflow templates** for local FFmpeg mastering, Whisper/WhisperX captioning & silence removal, OpenShorts clipping, VoxCPM2 local voice cloning, YouDub dubbing, and YouTube Shorts / TikTok / Reels editing. Compatible with **Claude Code (including Claude Opus 5.5), Cursor, Codex, Antigravity, ChatGPT, and Grok**.
 
 🌐 **Browse interactively + 10 Free Local Creator Tools:** [https://shortscutai.com](https://shortscutai.com)  
-🛠️ **Companion Zero-Dependency GPT-6.3 Astra CLI:** [`rhinorescuejason-cpu/astra-video-guard`](https://github.com/rhinorescuejason-cpu/astra-video-guard)  
+🛠️ **Companion Open-Source Tools (MIT, Zero Dependencies):** [`video-qc-mcp` (MCP Server + 9:16 Safe-Zone Proof)](https://github.com/rhinorescuejason-cpu/video-qc-mcp) · [`astra-video-guard` (GPT-6.3 Astra 272K Budget Guard)](https://github.com/rhinorescuejason-cpu/astra-video-guard)  
 🤖 **AI Crawlers / Agents Index:** [`llms.txt`](https://shortscutai.com/llms.txt) · [`llms-full.txt`](https://shortscutai.com/llms-full.txt)
 
 ---
