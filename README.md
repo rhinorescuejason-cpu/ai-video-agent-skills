@@ -1,8 +1,8 @@
 # AI Video Agent Skills (MIT) — by [ShortsCutAI](https://shortscutai.com)
 
-> **19 drop-in, MIT-licensed `SKILL.md` workflow templates** for local FFmpeg mastering, Whisper/WhisperX captioning & silence removal, HyperFrames HTML-to-MP4 editing, Ghost Editor talking-head Reels, OpenShorts clipping, VoxCPM2 local voice cloning, YouDub dubbing, and YouTube Shorts / TikTok / Reels editing. Compatible with **Claude Code, Cursor, Codex, Antigravity, ChatGPT, and Grok**.
+> **20 drop-in, MIT-licensed `SKILL.md` workflow templates** for local FFmpeg mastering, Whisper/WhisperX captioning & silence removal, OpenShorts clipping, VoxCPM2 local voice cloning, YouDub dubbing, and YouTube Shorts / TikTok / Reels editing. Compatible with **Claude Code (including Claude Opus 5.5), Cursor, Codex, Antigravity, ChatGPT, and Grok**.
 
-🌐 **Browse interactively + 8 Free Local Creator Tools (incl. 1080×1920 Safe-Zone PNG Templates):** [https://shortscutai.com](https://shortscutai.com)  
+🌐 **Browse interactively + 9 Free Local Creator Tools:** [https://shortscutai.com](https://shortscutai.com)  
 🤖 **AI Crawlers / Agents Index:** [`llms.txt`](https://shortscutai.com/llms.txt) · [`llms-full.txt`](https://shortscutai.com/llms-full.txt)
 
 ---
@@ -35,12 +35,11 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 | --- | --- | --- |
 | `ffmpeg-lufs-voiceover-mastering` | Two-pass `loudnorm` + `sidechaincompress` BGM ducking on synthetic voice + music stem | Verified **`-14.02 LUFS`** integrated loudness, **`-6.81 dBTP`** true peak, **0** clipped frames; merged upstream into [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/ffmpeg-lufs-voiceover-mastering) (PR #2972) |
 | `faster-whisper-karaoke-silence-cutter` | `silencedetect` (`-35dB / 0.35s`) + `trim`/`atrim`/`concat` with 70ms breath padding on 4.00s clip | Trimmed to **`3.20s`** with **0** remaining gaps `>0.35s`; auto-checks `libass` and falls back cleanly to a 9:16 safe-zone `.ass` karaoke sidecar when host FFmpeg lacks `libass` |
-| `whisperx-diarized-captions` | 16 kHz mono WAV extraction + `libass` probe & multi-speaker `9:16` safe-zone `.ass`/`.srt` workflow | Merged upstream into [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/whisperx-diarized-captions) (PR `#3071`) alongside `ffmpeg-lufs-voiceover-mastering` (`#2972`) and `faster-whisper-karaoke-silence-cutter` (`#3033`) |
-| Commercial-Safe Upstream Hygiene | License audit across all 19 skills | 100% permissive upstream stacks (**MIT / Apache-2.0 / BSD-2-Clause / Unlicense**; AGPL and non-commercial weights excluded) |
+| Commercial-Safe Upstream Hygiene | License audit across all 20 skills | 100% permissive upstream stacks (**MIT / Apache-2.0 / BSD-2-Clause / Unlicense**; AGPL and non-commercial weights excluded) |
 
 ---
 
-## All 19 Free MIT Skills (By Creator Workflow Stage)
+## All 20 Free MIT Skills (By Creator Workflow Stage)
 
 ### Scripting & Packaging
 
@@ -54,8 +53,9 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 
 | Skill | What It Does | Links |
 | --- | --- | --- |
+| **GPT-6.3 Astra Video Rough-Cut & 272K Token Budget Guard Skill** | Chunk long raw videos with local FFmpeg proxies to stay under GPT-6.3 Astra's 272K input-token pricing cliff, emit structured rough-cut EDLs, and cut master clips losslessly with -14 LUFS & 9:16 safe-zone QC. | [SKILL.md](skills/astra-video-rough-cut-budget-guard/SKILL.md) · [Web Guide](https://shortscutai.com/skills/astra-video-rough-cut-budget-guard) |
 | **Faster-Whisper + FFmpeg Silence Cutter & Karaoke Captions Skill** | Automate dead-air removal (>0.35s pauses) and word-highlighted vertical ASS karaoke captions locally using faster-whisper and FFmpeg. | [SKILL.md](skills/faster-whisper-karaoke-silence-cutter/SKILL.md) · [Web Guide](https://shortscutai.com/skills/faster-whisper-karaoke-silence-cutter) |
-| **Ghost Editor (MIT) Claude Code Talking-Head Reels Skill** | Set up kurbaitaev/ghost-editor (MIT) locally in Claude Code or Codex to turn raw multi-take talking-head recordings into 19 styled Reels with safe-zone and -14 LUFS QA. | [SKILL.md](skills/ghost-editor-talking-head-reels/SKILL.md) · [Web Guide](https://shortscutai.com/skills/ghost-editor-talking-head-reels) |
+| **Ghost Editor (MIT) Claude Code Talking-Head Reels Skill** | Set up kurbaitaev/ghost-editor (MIT) locally in Claude Code or Codex to turn raw multi-take talking-head recordings into 19 styled Reels—with safe-zone and -14 LUFS verification. | [SKILL.md](skills/ghost-editor-talking-head-reels/SKILL.md) · [Web Guide](https://shortscutai.com/skills/ghost-editor-talking-head-reels) |
 | **1-to-10 Podcast & Video Repurposing Engine Skill** | Feed one cleaned long-form video or podcast transcript to produce 3 Shorts hooks, 1 crisp X thread, YouTube chapters, and a pinned comment. | [SKILL.md](skills/one-to-ten-video-repurposing-engine/SKILL.md) · [Web Guide](https://shortscutai.com/skills/one-to-ten-video-repurposing-engine) |
 | **OpenShorts (MIT) Self-Hosted Long-to-Shorts Clip Pipeline Skill** | Deploy and operate mutonby/openshorts (MIT) locally via Docker to turn long podcasts and YouTube videos into watermark-free 9:16 Shorts with split-screen framing. | [SKILL.md](skills/openshorts-local-clip-pipeline/SKILL.md) · [Web Guide](https://shortscutai.com/skills/openshorts-local-clip-pipeline) |
 | **Podcast-to-Shorts Viral Clip Selector Skill** | Feed any raw podcast, webinar, or YouTube transcript (.srt/.txt) to extract the top 5 standalone vertical clips with exact timestamps and hook edits. | [SKILL.md](skills/podcast-to-shorts-clip-selector/SKILL.md) · [Web Guide](https://shortscutai.com/skills/podcast-to-shorts-clip-selector) |
@@ -68,7 +68,7 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 | --- | --- | --- |
 | **AI Camera & Motion Prompt Director Skill** | Transform vague video ideas into cinematic AI video prompts with explicit camera movement, framing, lens depth, lighting, and subject motion rules. | [SKILL.md](skills/ai-camera-motion-prompt-director/SKILL.md) · [Web Guide](https://shortscutai.com/skills/ai-camera-motion-prompt-director) |
 | **Faceless YouTube Storyboard & Voice Skill** | Convert any explainer topic or blog post into a scene-by-scene visual storyboard, B-roll prompt sheet, and natural voiceover script. | [SKILL.md](skills/faceless-youtube-storyboard/SKILL.md) · [Web Guide](https://shortscutai.com/skills/faceless-youtube-storyboard) |
-| **HyperFrames (Apache-2.0) Agentic HTML-to-MP4 Video Editor Skill** | Run HeyGen's Apache-2.0 HyperFrames locally with Claude Code, Codex, or CLI to turn HTML, CSS, JavaScript, and media into deterministic MP4 videos with safe-zone & -14 LUFS QA. | [SKILL.md](skills/hyperframes-agentic-video-editor/SKILL.md) · [Web Guide](https://shortscutai.com/skills/hyperframes-agentic-video-editor) |
+| **HyperFrames (Apache-2.0) Agentic HTML-to-MP4 Video Editor Skill** | Run HeyGen's Apache-2.0 HyperFrames locally with Claude Code, Codex, or CLI to turn HTML, CSS, JavaScript, and media into deterministic MP4 videos—plus 9:16 safe-zone and -14 LUFS QC. | [SKILL.md](skills/hyperframes-agentic-video-editor/SKILL.md) · [Web Guide](https://shortscutai.com/skills/hyperframes-agentic-video-editor) |
 | **MoneyPrinterTurbo Faceless Shorts Automation Skill** | Configure, prompt, and batch-run the MIT-licensed MoneyPrinterTurbo pipeline to turn topics into voiced, stock-edited vertical Shorts. | [SKILL.md](skills/moneyprinterturbo-faceless-pipeline/SKILL.md) · [Web Guide](https://shortscutai.com/skills/moneyprinterturbo-faceless-pipeline) |
 | **Stickman Video Director Faceless Animation Skill** | Install kaomei/stickman-video-director (MIT) so your agent ships animated stickman faceless videos — Model Engine or local Code Engine — distinct from MoneyPrinter stock-footage pipelines. | [SKILL.md](skills/stickman-video-director-faceless/SKILL.md) · [Web Guide](https://shortscutai.com/skills/stickman-video-director-faceless) |
 
@@ -85,10 +85,8 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 
 ## Free Zero-Sign-Up Browser Tools on [ShortsCutAI](https://shortscutai.com/calculators/)
 
-- [YouTube Shorts, TikTok & Reels Safe-Zone Checker + 1080×1920 PNG](https://shortscutai.com/calculators/shorts-safe-zone-checker) — preview UI dead zones & export transparent PNG overlay
-- [TikTok Safe-Zone Checker & PNG Template](https://shortscutai.com/calculators/tiktok-safe-zone-checker) — exact 1080×1920 TikTok caption & action-rail template
-- [Instagram Reels Safe-Zone & 4:5 Grid Checker](https://shortscutai.com/calculators/instagram-reels-safe-zone-checker) — check both 9:16 Reels UI and 1080×1350 4:5 profile crop
-- [YouTube Shorts Safe-Zone Checker & PNG](https://shortscutai.com/calculators/youtube-shorts-safe-zone-checker) — clear YouTube title bars & linked-video pills
+- [GPT-6.3 Astra API vs Video SaaS Cost Calculator](https://shortscutai.com/calculators/gpt-6-3-astra-video-cost-calculator) — model the 272K input-token pricing cliff vs monthly clipping/captioning SaaS
+- [YouTube Shorts, TikTok & Reels Safe-Zone Checker](https://shortscutai.com/calculators/shorts-safe-zone-checker) — verify captions + export a free 1080×1920 transparent PNG overlay (also dedicated [TikTok](https://shortscutai.com/calculators/tiktok-safe-zone-checker), [Instagram Reels + 4:5 Grid](https://shortscutai.com/calculators/instagram-reels-safe-zone-checker), and [YouTube Shorts](https://shortscutai.com/calculators/youtube-shorts-safe-zone-checker) pages)
 - [YouTube Title & Thumbnail Mobile Previewer](https://shortscutai.com/calculators/youtube-thumbnail-previewer) — test 58-char truncation in Light & Dark mode
 - [Shorts Script Timer & Hook Checker](https://shortscutai.com/calculators/shorts-script-timer) — instant WPM runtime + 3-second hook audit
 - [AI Video Stack Finder](https://shortscutai.com/calculators/ai-video-stack-finder) — match your footage to the right AI video & voice stack
@@ -98,8 +96,8 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 
 ## Prefer Zero-Setup Cloud Tools?
 
-Read our independent side-by-side comparisons on [https://shortscutai.com/compare/](https://shortscutai.com/compare/) (Best Open-Source AI Video Editors 2026, HyperFrames vs Submagic & Fliki, Ghost Editor vs Submagic, Klap vs Vizard, Fish Audio vs ElevenLabs, and more).
+Read our independent side-by-side comparisons on [https://shortscutai.com/compare/](https://shortscutai.com/compare/) (Klap vs Vizard, OpusClip vs Submagic, Fish Audio vs ElevenLabs, Fliki vs Pictory, AutoClip vs OpusClip, and more).
 
 ## License
 
-All `SKILL.md` templates in this repository are released under the **MIT License**. Upstream open-source projects referenced by CLI skills (such as `heygen-com/hyperframes` (Apache-2.0), `kurbaitaev/ghost-editor` (MIT), `SYSTRAN/faster-whisper`, `harry0703/MoneyPrinterTurbo`, `mutonby/openshorts`, `m-bain/whisperX`, `yt-dlp`, `FFmpeg`, `OpenBMB/VoxCPM` (Apache-2.0), `kaomei/stickman-video-director` (MIT), and `liuzhao1225/YouDub-Desktop` (Apache-2.0)) retain their respective original licenses.
+All `SKILL.md` templates in this repository are released under the **MIT License**. Upstream open-source projects referenced by CLI skills (such as `SYSTRAN/faster-whisper`, `harry0703/MoneyPrinterTurbo`, `mutonby/openshorts`, `m-bain/whisperX`, `yt-dlp`, `FFmpeg`, `OpenBMB/VoxCPM` (Apache-2.0), `kaomei/stickman-video-director` (MIT), and `liuzhao1225/YouDub-Desktop` (Apache-2.0)) retain their respective original licenses.
