@@ -1,27 +1,45 @@
 ---
 name: freefall-mcp-macos-agent-setup
-description: Cross-platform (macOS 14+ & Windows 10/11) verified setup runbook to give Antigravity, Cherry Studio, ChatWise, Claude Desktop, Cursor, Windsurf, Cline, Claude Code, or Codex Computer Use via walidboulanouar/freefall MCP—supporting Kimi, Qwen-VL, GLM-4V, DeepSeek Hybrid dual-brain, LM Studio (:1234), Ollama, and cloud VLMs.
+description: Cross-platform (macOS 14+ & Windows 10/11) verified setup runbook to give Antigravity, Cherry Studio, ChatWise, Claude Desktop, Cursor, Windsurf, Cline, Claude Code, or Codex Computer Use via walidboulanouar/freefall—with honest Skydive speed comparison, API-first tuning, Kimi temperature=1 fix, LM Studio (:1234) fix, and 9 chat clients.
 license: MIT
 upstream_projects:
   - https://github.com/walidboulanouar/freefall (MIT open-source alternative to OpenAI Skydive with macOS app, Windows Win32 CLI & MCP server)
-  - https://github.com/rhinorescuejason-cpu/freefall-anywhere (MIT zero-dependency 12-model x 9-client x macOS/Windows configurator & vision probe)
+  - https://github.com/rhinorescuejason-cpu/freefall-anywhere (MIT zero-dependency 12-model x 9-client x macOS/Windows configurator, MCP server & vision probe)
   - https://github.com/rhinorescuejason-cpu/video-qc-mcp (MIT Glama A-rated Video QC MCP for recorded screen demos)
 source: https://shortscutai.com/skills/freefall-mcp-macos-agent-setup
 ---
 
-# Universal Freefall MCP Computer Use Setup (macOS + Windows · Any Model · 9 Chat Clients)
+# Universal Freefall Computer Use Setup (macOS + Windows · Honest Speed Guide · Any Model · 9 Chat Clients)
 
-Follow this verified, safety-first runbook when a user wants to give **any desktop AI chat client** (**Antigravity, Cherry Studio, ChatWise, Claude Desktop, Cursor, Windsurf, Cline/Roo Code, Claude Code, or Codex**) real **Computer Use** (screen observation + guarded mouse/keyboard control) on **macOS 14+ or Windows 10/11** using **[`walidboulanouar/freefall`](https://github.com/walidboulanouar/freefall)** and **[`freefall-anywhere`](https://github.com/rhinorescuejason-cpu/freefall-anywhere)**.
+Follow this battle-tested, safety-first runbook when setting up **[`walidboulanouar/freefall`](https://github.com/walidboulanouar/freefall)** across **macOS 14+ or Windows 10/11** with **[`freefall-anywhere`](https://github.com/rhinorescuejason-cpu/freefall-anywhere)**.
 
 ---
 
-## Core Architecture: Two Ways Any Model Gains Computer Use
-1. **Mode A — Multimodal Chat Client as Brain (`freefall_observe` + `freefall_act`, Zero Extra Model Spend):**
-   - Your frontier multimodal chat client (Antigravity, Claude Desktop, Cursor, Cherry Studio with Gemini/Claude/GPT/Kimi/Qwen-VL) reads the screenshot from `freefall_observe`, plans actions directly, and sends deterministic commands through `freefall_act`.
-   - Freefall acts purely as eyes, hands, and the safety gate—no secondary API call required.
-2. **Mode B — Text-Only DeepSeek Hybrid Dual-Brain (`freefall_run_task` / `freefall_decide`):**
-   - Pure text models like **DeepSeek-R1 / DeepSeek-V3** cannot ingest raw screenshots directly.
-   - Run **DeepSeek** inside **Cherry Studio, ChatWise, or Cline** as the high-level task planner, while Freefall uses a local VLM (**LM Studio `qwen/qwen3.5-9b`**) or cloud VLM (**Kimi `kimi-k2.5`**, **Qwen-VL `qwen-vl-max`**, **GLM-4V `glm-4v-plus`**) to see the screen and execute safely.
+## Honest Reality Check: How to Get Closest to OpenAI Skydive Speed (API-First, Not Chat-Window Round-Trips)
+Be upfront with the user before they start—**open-source Freefall does not match OpenAI Skydive's native streaming latency if driven step-by-step from a chat window**:
+
+1. **Fastest Path (0.4s–1.5s/step): Direct Cloud Vision API in Freefall's Brain (`Freefall.app` `⌃Space` or 1-shot `freefall_run_task`)**
+   - Configure a fast **non-reasoning** cloud Vision API (`gemini-3.1-flash-lite`, Gemini Live, OpenAI Realtime, or `qwen-vl-plus`), set `max_edge = 1024`, `jpeg_quality = 60`, and `decider = "local"` in `config.toml`.
+   - Either talk/type directly inside **`Freefall.app` (`⌃Space`)** or send **one** `freefall_run_task(text="...")` MCP call so Freefall executes the full multi-step sequence locally without chat-window latency.
+2. **Why Step-by-Step Chat-Window MCP (`freefall_observe` + `freefall_act`) Feels Slow:**
+   - Sending screenshots back and forth through a long chat session adds 10–30s per click and burns context tokens. Reserve `freefall_observe` + `freefall_act` for surgical one-off checks; never pixel-click complex web code editors (use Playwright / Chrome DevTools MCP for browsers, and Freefall for native desktop apps without APIs).
+3. **Local 9B Models = Privacy, Not Speed:**
+   - Local LM Studio (`qwen/qwen3.5-9b`) averages **~6.7s/step**—great for 100% offline privacy, too slow for live Skydive-like interaction.
+4. **Text-Only DeepSeek Hybrid Dual-Brain:**
+   - DeepSeek-R1/V3 cannot read raw screenshots directly. Run DeepSeek inside Cherry Studio / ChatWise / Cline to issue high-level `freefall_run_task` goals while Freefall's Brain uses a fast Vision API as its eyes.
+
+---
+
+## 4 Real Pitfalls We Hit & Exact Fixes
+1. **Kimi K2.5 / K2.7 / K3 HTTP 400 (`invalid temperature: only 1 is allowed`):**
+   - Upstream `src/freefall/providers/openai_compatible.py` hardcodes `"temperature": 0.2`. Patch it to `"temperature": 1 if model.lower().startswith("kimi-") else 0.2` and set `max_tokens = 1600` (since Kimi K2.7/K3 reasoning models do not allow `thinking: disabled`).
+   - Real macOS test (`kimi-k2.7-code-highspeed`): **0.38s** first click, **1.18s** form fill, **11.65s** total for an 8-step browser submission; complex pages can still trigger ~6.6s reasoning chains.
+2. **LM Studio (`:1234`) Instant `error` on GUI `Local`:**
+   - Freefall's macOS GUI `Local` hard-maps to Ollama (`:11434`). Map both `ollama` and `lmstudio` to `http://localhost:1234/v1` under `[base_urls]` in `~/.config/freefall/config.toml`.
+3. **`mode unavailable on this client` When Switching to `drive`:**
+   - Enabling `Allow Drive mode` in Settings only unlocks the option—you must also switch the menu-bar popover from `Dry-run` to `Drive` (and reconnect/restart `Freefall.app` if an older session is still open).
+4. **5px Coordinate Misses on Dense UIs:**
+   - Turn on **Private (single-app) mode** so Freefall exposes macOS Accessibility element IDs (`press #12`, `type #5 "..."`) instead of guessing raw pixels.
 
 ---
 
@@ -32,14 +50,12 @@ Follow this verified, safety-first runbook when a user wants to give **any deskt
 mkdir -p ~/Projects
 git clone --depth 1 https://github.com/walidboulanouar/freefall ~/Projects/freefall
 cd ~/Projects/freefall
-make app        # Builds pinned Python .venv + native Freefall.app (~30-60s)
-make doctor     # Diagnostics only; clicks nothing
+make app && make doctor
 open ~/Projects/freefall/app/build/Freefall.app
 ```
-*(Do **not** move the ad-hoc signed `Freefall.app` after granting Screen Recording / Accessibility / Microphone permissions, or macOS TCC resets permissions. Use `make app-stable` if you rebuild often.)*
+*(Do **not** move the ad-hoc signed `Freefall.app` after granting macOS TCC permissions.)*
 
 ### Windows 10 / 11 (Experimental Win32 Python CLI + `freefall mcp`)
-Upstream Freefall includes a real Python Win32 backend (`src/freefall/act/windows.py` with DPI awareness, Win32 SendInput, `Esc x2` kill switch, and `freefall mcp`; a native Rust client is also in progress). In PowerShell (Python 3.11+):
 ```powershell
 mkdir $HOME\Projects -Force
 git clone --depth 1 https://github.com/walidboulanouar/freefall "$HOME\Projects\freefall"
@@ -52,53 +68,28 @@ python -m venv .venv
 
 ---
 
-## Step 2: Generate Safe `config.toml` & MCP JSON (12 Models × 9 Chat Clients)
-Use the zero-dependency MIT CLI `freefall-anywhere` (or the 100% client-side web tool at https://shortscutai.com/calculators/freefall-mcp-config-generator) so you never hand-edit paths or accidentally write plaintext keys to disk:
-
+## Step 2: Generate Speed-Tuned `config.toml` & MCP Config (`freefall-anywhere`)
 ```bash
 git clone https://github.com/rhinorescuejason-cpu/freefall-anywhere ~/Projects/freefall-anywhere
 cd ~/Projects/freefall-anywhere
 
-# Examples:
-# 1) macOS + 100% offline LM Studio (:1234) + Google Antigravity
-node ./bin/freefall-anywhere.mjs generate --os macos --provider lmstudio --client antigravity
-
-# 2) Windows + Kimi (Moonshot CN) + Cherry Studio
+# Generate speed-tuned config.toml (max_edge=1024, jpeg_quality=60, decider=local) + MCP JSON
+node ./bin/freefall-anywhere.mjs generate --os macos --provider gemini --client antigravity
 node ./bin/freefall-anywhere.mjs generate --os windows --provider kimi-cn --client cherry-studio
-
-# 3) DeepSeek Hybrid Dual-Brain + Cline / Roo Code
 node ./bin/freefall-anywhere.mjs generate --os windows --provider deepseek-hybrid --client cline
 
-# 4) Write safe ~/.config/freefall/config.toml (refuses overwrite without --force)
-node ./bin/freefall-anywhere.mjs write-config --provider lmstudio --model qwen/qwen3.5-9b
+# Probe vision support & latency with a 68-byte 1x1 PNG before going live
+node ./bin/freefall-anywhere.mjs check-vision --provider kimi-cn --model kimi-k2.7-code-highspeed
 ```
-
-### Crucial Model Presets (`~/.config/freefall/config.toml`)
-- **LM Studio (`:1234`) Offline Fix:** Freefall's macOS GUI `Local` option maps internally to `ollama` (`:11434`). Setting both `ollama = "http://localhost:1234/v1"` and `lmstudio = "http://localhost:1234/v1"` under `[base_urls]` fixes immediate `notes: ["error"]` failures.
-- **Kimi (Moonshot CN / Global):** `provider = "openai-compatible:kimi-k2.5"`, `openai-compatible = "https://api.moonshot.cn/v1"` (or `.ai/v1`), `[key_envs] openai-compatible = ["MOONSHOT_API_KEY"]`.
-- **Qwen-VL (DashScope):** `provider = "openai-compatible:qwen-vl-max"`, `openai-compatible = "https://dashscope.aliyuncs.com/compatible-mode/v1"`, `DASHSCOPE_API_KEY`.
-- **Zhipu GLM-4V:** `provider = "openai-compatible:glm-4v-plus"`, `openai-compatible = "https://open.bigmodel.cn/api/paas/v4"`, `ZHIPU_API_KEY`.
-- **SiliconFlow:** `provider = "openai-compatible:Qwen/Qwen2.5-VL-72B-Instruct"`, `openai-compatible = "https://api.siliconflow.cn/v1"`, `SILICONFLOW_API_KEY`.
 
 ---
 
-## Step 3: Probe Vision Capability Before Going Live
-Verify your chosen endpoint actually accepts image payloads (sends a tiny 68-byte 1×1 PNG locally):
-```bash
-node ~/Projects/freefall-anywhere/bin/freefall-anywhere.mjs check-vision --provider lmstudio --model qwen/qwen3.5-9b
-```
-If the response reports `visionSupported: false`, switch Freefall's planner to a true VLM or use **DeepSeek Hybrid mode**.
+## Step 3: Mandatory Safety Guardrails (Both OSes)
+1. Never store plaintext API keys in `config.toml`; export env vars (`GEMINI_API_KEY`, `MOONSHOT_API_KEY`, `DASHSCOPE_API_KEY`) or keep them in a `chmod 600` local env file.
+2. Keep `dry_run = true` and `confirmations = true` until your first test passes; turn **OFF** `Let the model see Freefall`; use **Private mode** with cloud APIs.
+3. **Universal Emergency Stop:** Press **`Esc` twice within 1 second** on macOS or Windows.
 
----
-
-## Step 4: Mandatory Safety Guardrails (Both OSes)
-1. Keep `dry_run = true` and `confirmations = true` in `config.toml` until your first test passes.
-2. On macOS `Freefall.app`: keep **Allow Drive mode OFF** initially, turn **OFF** `Let the model see Freefall`, and enable **Private (single-app) mode** whenever using any cloud API.
-3. Always start with `freefall_tasks()` → `freefall_observe()` → `freefall_run_task(mode="dry-run", ...)` → `freefall_stop()`.
-4. **Universal Kill Switch:** Press **`Esc` twice within 1 second** on either macOS or Windows to abort immediately.
-
-## Companion Tools & Links
-- **Interactive Web Config Generator (Zero Key Upload):** https://shortscutai.com/calculators/freefall-mcp-config-generator
-- **Universal CLI Repo (`freefall-anywhere`, MIT):** https://github.com/rhinorescuejason-cpu/freefall-anywhere
-- **Freefall vs OpenAI Skydive Creator Comparison:** https://shortscutai.com/compare/freefall-vs-openai-skydive-for-video-creators
-- **Turn Freefall Screen Demos Into 9:16 Shorts:** https://shortscutai.com/skills/freefall-skydive-screen-tutorial-to-shorts
+## Companion Links
+- **100% Local Web Config Generator:** https://shortscutai.com/calculators/freefall-mcp-config-generator
+- **Universal CLI & MCP Server (`freefall-anywhere`, MIT):** https://github.com/rhinorescuejason-cpu/freefall-anywhere
+- **Honest Freefall vs OpenAI Skydive Review:** https://shortscutai.com/compare/freefall-vs-openai-skydive-for-video-creators
