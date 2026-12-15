@@ -1,9 +1,9 @@
 # AI Video Agent Skills (MIT) — by [ShortsCutAI](https://shortscutai.com)
 
-> **21 drop-in, MIT-licensed `SKILL.md` workflow templates** for local FFmpeg mastering, Whisper/WhisperX captioning & silence removal, OpenShorts clipping, VoxCPM2 local voice cloning, YouDub dubbing, and YouTube Shorts / TikTok / Reels editing. Compatible with **Claude Code (including Claude Opus 5.5), Cursor, Codex, Antigravity, ChatGPT, and Grok**.
+> **24 drop-in, MIT-licensed `SKILL.md` workflow templates** for local FFmpeg mastering, Whisper/WhisperX captioning & silence removal, OpenShorts clipping, VoxCPM2 local voice cloning, YouDub dubbing, and YouTube Shorts / TikTok / Reels editing. Compatible with **Claude Code (including Claude Opus 5.5), Cursor, Codex, Antigravity, ChatGPT, and Grok**.
 
 🌐 **Browse interactively + 10 Free Local Creator Tools:** [https://shortscutai.com](https://shortscutai.com)  
-🛠️ **Companion Open-Source MCPs & CLI (MIT, Zero Dependencies):** [`video-qc-mcp` (Video QC & 9:16 Safe-Zone Proof)](https://github.com/rhinorescuejason-cpu/video-qc-mcp) · [`podcast-srt-mcp` (Podcast & SRT/ASS Post-Production)](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp) · [`astra-video-guard` (GPT-6.3 Astra 272K Budget Guard)](https://github.com/rhinorescuejason-cpu/astra-video-guard)  
+🛠️ **Companion Open-Source MCPs & CLI (MIT, Zero Dependencies):** [`video-qc-mcp` (Video QC & 9:16 Safe-Zone Proof · Glama A)](https://github.com/rhinorescuejason-cpu/video-qc-mcp) · [`podcast-srt-mcp` (Podcast & SRT/ASS Post-Production · Glama A)](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp) · [`astra-video-guard` (GPT-6.3 Astra 272K & 512MB Guard MCP/CLI)](https://github.com/rhinorescuejason-cpu/astra-video-guard) · [`video-edl-nle-mcp` (AI JSON EDL → DaVinci/Premiere/FCPXML MCP)](https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp)  
 🤖 **AI Crawlers / Agents Index:** [`llms.txt`](https://shortscutai.com/llms.txt) · [`llms-full.txt`](https://shortscutai.com/llms-full.txt)
 
 ---
@@ -36,11 +36,11 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 | --- | --- | --- |
 | `ffmpeg-lufs-voiceover-mastering` | Two-pass `loudnorm` + `sidechaincompress` BGM ducking on synthetic voice + music stem | Verified **`-14.02 LUFS`** integrated loudness, **`-6.81 dBTP`** true peak, **0** clipped frames; merged upstream into [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/ffmpeg-lufs-voiceover-mastering) (PR #2972) |
 | `faster-whisper-karaoke-silence-cutter` | `silencedetect` (`-35dB / 0.35s`) + `trim`/`atrim`/`concat` with 70ms breath padding on 4.00s clip | Trimmed to **`3.20s`** with **0** remaining gaps `>0.35s`; auto-checks `libass` and falls back cleanly to a 9:16 safe-zone `.ass` karaoke sidecar when host FFmpeg lacks `libass` |
-| Commercial-Safe Upstream Hygiene | License audit across all 21 skills | Permissive **MIT / Apache-2.0 / BSD-2-Clause / Unlicense** stacks for local CLI skills (optional commercial-tier notes flagged explicitly on frameworks like Remotion; AGPL & non-commercial weights excluded) |
+| Commercial-Safe Upstream Hygiene | License audit across all 24 skills | Permissive **MIT / Apache-2.0 / BSD-2-Clause / Unlicense** stacks for local CLI skills (optional commercial-tier notes flagged explicitly on frameworks like Remotion; AGPL & non-commercial weights excluded) |
 
 ---
 
-## All 21 Free MIT Skills (By Creator Workflow Stage)
+## All 24 Free MIT Skills (By Creator Workflow Stage)
 
 ### Scripting & Packaging
 
@@ -54,6 +54,8 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 
 | Skill | What It Does | Links |
 | --- | --- | --- |
+| **GPT-6.3 Astra Rough Cut to DaVinci Resolve & Premiere Pro (EDL/FCPXML) Skill** | Bridge GPT-6.3 Astra's missing NLE timeline: convert Astra JSON rough-cut EDLs into DaVinci Resolve, Adobe Premiere Pro, and Final Cut Pro CMX 3600 .edl & FCPXML v1.10 files. | [SKILL.md](skills/astra-edl-to-resolve-premiere/SKILL.md) · [Web Guide](https://shortscutai.com/skills/astra-edl-to-resolve-premiere) |
+| **GPT-6.3 Astra Rendered Draft A/V Sync & Pass-2 Review Skill** | Audit rendered GPT-6.3 Astra v1 MP4 exports for A/V duration drift, black frames, and trailing dead air before running a capped 1-pass revision. | [SKILL.md](skills/astra-rendered-draft-av-review/SKILL.md) · [Web Guide](https://shortscutai.com/skills/astra-rendered-draft-av-review) |
 | **GPT-6.3 Astra Video Rough-Cut & 272K Token Budget Guard Skill** | Chunk long raw videos with local FFmpeg proxies to stay under GPT-6.3 Astra's 272K input-token pricing cliff, emit structured rough-cut EDLs, and cut master clips losslessly with -14 LUFS & 9:16 safe-zone QC. | [SKILL.md](skills/astra-video-rough-cut-budget-guard/SKILL.md) · [Web Guide](https://shortscutai.com/skills/astra-video-rough-cut-budget-guard) |
 | **Faster-Whisper + FFmpeg Silence Cutter & Karaoke Captions Skill** | Automate dead-air removal (>0.35s pauses) and word-highlighted vertical ASS karaoke captions locally using faster-whisper and FFmpeg. | [SKILL.md](skills/faster-whisper-karaoke-silence-cutter/SKILL.md) · [Web Guide](https://shortscutai.com/skills/faster-whisper-karaoke-silence-cutter) |
 | **Ghost Editor (MIT) Claude Code Talking-Head Reels Skill** | Set up kurbaitaev/ghost-editor (MIT) locally in Claude Code or Codex to turn raw multi-take talking-head recordings into 19 styled Reels—with safe-zone and -14 LUFS verification. | [SKILL.md](skills/ghost-editor-talking-head-reels/SKILL.md) · [Web Guide](https://shortscutai.com/skills/ghost-editor-talking-head-reels) |
@@ -68,6 +70,7 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 | Skill | What It Does | Links |
 | --- | --- | --- |
 | **AI Camera & Motion Prompt Director Skill** | Transform vague video ideas into cinematic AI video prompts with explicit camera movement, framing, lens depth, lighting, and subject motion rules. | [SKILL.md](skills/ai-camera-motion-prompt-director/SKILL.md) · [Web Guide](https://shortscutai.com/skills/ai-camera-motion-prompt-director) |
+| **GPT-6.3 Astra Native Audio Beat-Sync & B-Roll Director Skill** | Use GPT-6.3 Astra's native audio+visual hearing to align B-roll cutaways to spoken emphasis and music beats, then render non-destructively with FFmpeg and -14 LUFS ducking. | [SKILL.md](skills/astra-broll-beat-sync-director/SKILL.md) · [Web Guide](https://shortscutai.com/skills/astra-broll-beat-sync-director) |
 | **Faceless YouTube Storyboard & Voice Skill** | Convert any explainer topic or blog post into a scene-by-scene visual storyboard, B-roll prompt sheet, and natural voiceover script. | [SKILL.md](skills/faceless-youtube-storyboard/SKILL.md) · [Web Guide](https://shortscutai.com/skills/faceless-youtube-storyboard) |
 | **HyperFrames (Apache-2.0) Agentic HTML-to-MP4 Video Editor Skill** | Run HeyGen's Apache-2.0 HyperFrames locally with Claude Code, Codex, or CLI to turn HTML, CSS, JavaScript, and media into deterministic MP4 videos—plus 9:16 safe-zone and -14 LUFS QC. | [SKILL.md](skills/hyperframes-agentic-video-editor/SKILL.md) · [Web Guide](https://shortscutai.com/skills/hyperframes-agentic-video-editor) |
 | **MoneyPrinterTurbo Faceless Shorts Automation Skill** | Configure, prompt, and batch-run the MIT-licensed MoneyPrinterTurbo pipeline to turn topics into voiced, stock-edited vertical Shorts. | [SKILL.md](skills/moneyprinterturbo-faceless-pipeline/SKILL.md) · [Web Guide](https://shortscutai.com/skills/moneyprinterturbo-faceless-pipeline) |
