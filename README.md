@@ -1,9 +1,9 @@
 # AI Video Agent Skills (MIT) — by [ShortsCutAI](https://shortscutai.com)
 
-> **28 drop-in, MIT-licensed `SKILL.md` workflow templates** for local FFmpeg mastering, Whisper/WhisperX captioning & silence removal, OpenShorts clipping, VoxCPM2 local voice cloning, YouDub dubbing, and YouTube Shorts / TikTok / Reels editing. Compatible with **Claude Code (including Claude Opus 5.5), Cursor, Codex, Antigravity, ChatGPT, and Grok**.
+> **29 drop-in, MIT-licensed `SKILL.md` workflow templates** for local FFmpeg mastering, Whisper/WhisperX captioning & silence removal, OpenShorts clipping, VoxCPM2 local voice cloning, YouDub dubbing, and YouTube Shorts / TikTok / Reels editing. Compatible with **Claude Code (including Claude Opus 5.5), Cursor, Codex, Antigravity, ChatGPT, and Grok**.
 
 🌐 **Browse interactively + 10 Free Local Creator Tools:** [https://shortscutai.com](https://shortscutai.com)  
-🛠️ **Companion Open-Source MCPs & CLI (MIT, Zero Dependencies):** [`video-qc-mcp` (Video QC & 9:16 Safe-Zone Proof · Glama A)](https://github.com/rhinorescuejason-cpu/video-qc-mcp) · [`podcast-srt-mcp` (Podcast & SRT/ASS Post-Production · Glama A)](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp) · [`astra-video-guard` (GPT-6.3 Astra 272K & 512MB Guard MCP/CLI)](https://github.com/rhinorescuejason-cpu/astra-video-guard) · [`video-edl-nle-mcp` (AI JSON EDL → DaVinci/Premiere/FCPXML MCP)](https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp)  
+🛠️ **Companion Open-Source MCPs, Scene Kits & CLI (MIT, Zero Dependencies):** [`video-qc-mcp` (Video QC & 9:16 Safe-Zone Proof · Glama A)](https://github.com/rhinorescuejason-cpu/video-qc-mcp) · [`podcast-srt-mcp` (Podcast & SRT/ASS Post-Production · Glama A)](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp) · [`astra-video-guard` (GPT-6.3 Astra 272K & 512MB Guard MCP/CLI · Glama A)](https://github.com/rhinorescuejason-cpu/astra-video-guard) · [`video-edl-nle-mcp` (AI JSON EDL → DaVinci/Premiere/FCPXML MCP · Glama A)](https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp) · [`video-contact-sheet-mcp` (Low-Token Keyframe Contact Sheets & VIDEO.md MCP)](https://github.com/rhinorescuejason-cpu/video-contact-sheet-mcp) · [`shorts-explainer-kit` (9:16 Safe-Zone HTML Explainer Scenes)](https://github.com/rhinorescuejason-cpu/shorts-explainer-kit)  
 🤖 **AI Crawlers / Agents Index:** [`llms.txt`](https://shortscutai.com/llms.txt) · [`llms-full.txt`](https://shortscutai.com/llms-full.txt)
 
 ---
@@ -36,11 +36,11 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 | --- | --- | --- |
 | `ffmpeg-lufs-voiceover-mastering` | Two-pass `loudnorm` + `sidechaincompress` BGM ducking on synthetic voice + music stem | Verified **`-14.02 LUFS`** integrated loudness, **`-6.81 dBTP`** true peak, **0** clipped frames; merged upstream into [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/ffmpeg-lufs-voiceover-mastering) (PR #2972) |
 | `faster-whisper-karaoke-silence-cutter` | `silencedetect` (`-35dB / 0.35s`) + `trim`/`atrim`/`concat` with 70ms breath padding on 4.00s clip | Trimmed to **`3.20s`** with **0** remaining gaps `>0.35s`; auto-checks `libass` and falls back cleanly to a 9:16 safe-zone `.ass` karaoke sidecar when host FFmpeg lacks `libass` |
-| Commercial-Safe Upstream Hygiene | License audit across all 28 skills | Permissive **MIT / Apache-2.0 / BSD-2-Clause / Unlicense** stacks for local CLI skills (optional commercial-tier notes flagged explicitly on frameworks like Remotion; AGPL & non-commercial weights excluded) |
+| Commercial-Safe Upstream Hygiene | License audit across all 29 skills | Permissive **MIT / Apache-2.0 / BSD-2-Clause / Unlicense** stacks for local CLI skills (optional commercial-tier notes flagged explicitly on frameworks like Remotion; AGPL & non-commercial weights excluded) |
 
 ---
 
-## All 28 Free MIT Skills (By Creator Workflow Stage)
+## All 29 Free MIT Skills (By Creator Workflow Stage)
 
 ### Scripting & Packaging
 
@@ -85,6 +85,7 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 | Skill | What It Does | Links |
 | --- | --- | --- |
 | **ElevenLabs Voice Pacing & Emotion Formatter Skill** | Rewrite flat written scripts into natural, breath-paced TTS narration so you stop burning ElevenLabs or AI voice credits on robotic retakes. | [SKILL.md](skills/elevenlabs-voice-pacing-formatter/SKILL.md) · [Web Guide](https://shortscutai.com/skills/elevenlabs-voice-pacing-formatter) |
+| **FFmpeg Seamless BGM Loop & Sidechain Auto-Ducking Skill** | Seamlessly loop any short background music track to exact voiceover duration, fade out cleanly, sidechain-duck under speech, and master to -14 LUFS — 100% locally with zero overwrite risk. | [SKILL.md](skills/ffmpeg-bgm-auto-duck-loop/SKILL.md) · [Web Guide](https://shortscutai.com/skills/ffmpeg-bgm-auto-duck-loop) |
 | **FFmpeg -14 LUFS Voiceover & BGM Ducking Mastering Skill** | Batch-master AI voiceovers to YouTube, TikTok & Shorts loudness standards (-14 LUFS, -1.0 dBTP) with automatic background music ducking. | [SKILL.md](skills/ffmpeg-lufs-voiceover-mastering/SKILL.md) · [Web Guide](https://shortscutai.com/skills/ffmpeg-lufs-voiceover-mastering) |
 | **Local Multilingual Video Dubbing & atempo Sync Guard Skill** | Keep dubbed multilingual Shorts and YouTube videos tightly in sync: clamp FFmpeg atempo speech stretch (0.85x–1.25x), align dubbed segments to original SRT timestamps, duck background audio, and master to -14 LUFS. | [SKILL.md](skills/local-video-multilang-dub-sync/SKILL.md) · [Web Guide](https://shortscutai.com/skills/local-video-multilang-dub-sync) |
 | **VoxCPM2 Local Voice Design & Controllable Clone Skill** | Install OpenBMB/VoxCPM (Apache-2.0) locally for text-described Voice Design, controllable cloning, 30-language TTS, and 48kHz studio output — then master to -14 LUFS. | [SKILL.md](skills/voxcpm-local-voice-design-clone/SKILL.md) · [Web Guide](https://shortscutai.com/skills/voxcpm-local-voice-design-clone) |
