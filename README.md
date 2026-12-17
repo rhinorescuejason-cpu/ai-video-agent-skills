@@ -1,5 +1,7 @@
 # AI Video Agent Skills (MIT) — by [ShortsCutAI](https://shortscutai.com)
 
+[![GitHub stars](https://img.shields.io/github/stars/rhinorescuejason-cpu/ai-video-agent-skills?style=social)](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/stargazers)
+
 > **38 drop-in, MIT-licensed `SKILL.md` workflow templates** for local FFmpeg mastering, JEPA low-token video keyframe routing, Whisper/WhisperX captioning & silence removal, OpenShorts clipping, VoxCPM2 local voice cloning, YouDub dubbing, and YouTube Shorts / TikTok / Reels editing. Compatible with **Claude Code (including Claude Opus 5.5), Cursor, Codex, Antigravity, ChatGPT, and Grok**.
 
 🌐 **Browse interactively + 16 Free Local Creator Tools:** [https://shortscutai.com](https://shortscutai.com)  
@@ -119,6 +121,10 @@ Every local CLI skill enforces non-destructive writes (`-n` no-clobber), explici
 - Read our independent side-by-side comparisons on [https://shortscutai.com/compare/](https://shortscutai.com/compare/) (GPT-6.3 Astra vs Submagic/Klap/Fliki, OpusClip vs Vizard, Fish Audio vs ElevenLabs, and more).
 - Need the full **4K Safe-Zone Overlays + 20 Viral `.ass` Caption Presets + 50 Hooks Pro Pack**? Visit [https://shortscutai.com/pro-pack](https://shortscutai.com/pro-pack).
 - **Agencies & Podcast Studios:** Need a custom local FFmpeg, MCP, or Codex batch video pipeline? Email `hello@shortscutai.com`.
+
+## Support
+
+If `ai-video-agent-skills` saved you time, please consider giving it a ⭐ on [GitHub](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills) — it helps others discover the project!
 
 ## License
 
