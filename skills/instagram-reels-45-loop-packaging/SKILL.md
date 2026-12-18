@@ -1,6 +1,6 @@
 ---
 name: instagram-reels-45-loop-packaging
-description: Package Instagram Reels locally via FFmpeg for 2026 rules: smooth micro-fade loop MP4 (-14 LUFS, metadata stripped, -n), 1080x1350 (4:5) profile grid cover preview PNG, strict <=5 hashtag cap, and DM-Send CTA copy.
+description: "Package Instagram Reels locally via FFmpeg for 2026 rules: smooth micro-fade loop MP4 (-14 LUFS, metadata stripped, -n), 1080x1350 (4:5) profile grid cover preview PNG, strict <=5 hashtag cap, and DM-Send CTA copy."
 license: MIT
 upstream_projects:
   - https://ffmpeg.org/ (Local FFmpeg/FFprobe CLI)

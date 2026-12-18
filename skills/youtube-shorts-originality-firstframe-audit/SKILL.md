@@ -30,7 +30,7 @@ command -v ffmpeg >/dev/null && command -v ffprobe >/dev/null && ffmpeg -version
 
 ### Step 1: Scan First 3.2 Seconds for Black Frames & Opening Silence
 ```bash
-ffmpeg -t 3.2 -i draft_short.mp4 -vf "blackdetect=d=0.12:pix_th=0.10" -af "silencedetect=noise=-35dB:d=0.25" -f null - 2>&1 | grep -E "black_start|silence_start|Duration"
+ffmpeg -t 3.2 -i draft_short.mp4 -vf "blackdetect=d=0.12:pix_th=0.10" -af "silencedetect=noise=-35dB:d=0.25" -f null - 2>&1 | grep -E "black_start|silence_|Duration"
 ```
 - **Rule:** If `black_start:0` or `silence_start:0` appears for `>0.25s`, trim the dead lead-in before publishing!
 
