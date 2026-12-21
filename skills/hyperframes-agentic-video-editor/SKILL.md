@@ -33,7 +33,7 @@ When the user wants a **deterministic, code-editable AI video editor** for launc
    - When the user asks for changes (bigger headline, tighter beat timing, new captions, updated data numbers), edit only the target HTML/CSS/JS block and re-render to a new output path rather than regenerating unrelated scenes.
 4. **Pre-Publish Safe-Zone & Loudness QA:**
    - Inspect the rendered MP4 stream (`ffprobe`) for expected `1080x1920` or `1920x1080` dimensions, codec (`h264`/`yuv420p`), and frame rate.
-   - Check vertical framing visually (or grab a `1080x1920` transparent PNG guide) at https://shortscutai.com/calculators/shorts-safe-zone-checker.
+   - Check vertical framing visually (or grab a `1080x1920` transparent PNG guide) at [Shorts Safe-Zone Checker](https://shortscutai.com/calculators/shorts-safe-zone-checker).
    - Verify audio loudness sits near `-14 LUFS` (`<= -1.0 dBTP`); if voiceover levels are uneven, master via the ShortsCutAI **ffmpeg-lufs-voiceover-mastering** Skill (https://shortscutai.com/skills/ffmpeg-lufs-voiceover-mastering).
 
 ## Non-Technical Cloud Fallback

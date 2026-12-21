@@ -35,9 +35,10 @@ mkdir -p demo_work
 ffmpeg -n -i raw_demo.mp4 \
   -filter_complex "
     color=c=#0b1020:s=1920x1080:r=30[bg];
-    [0:v]fps=30,scale=1800:1012:force_original_aspect_ratio=decrease:flags=lanczos,
-      crop=w='if(between(t,3,7),iw/1.35,iw)':h='if(between(t,3,7),ih/1.35,ih)':x='if(between(t,3,7),iw*0.10,0)':y='if(between(t,3,7),ih*0.08,0)',
-      scale=1760:990:flags=lanczos,setsar=1[fg];
+    [0:v]fps=30,split=2[src_base][src_zoom];
+    [src_base]scale=1760:990:force_original_aspect_ratio=decrease:flags=lanczos,pad=1760:990:(ow-iw)/2:(oh-ih)/2:color=#0b1020,setsar=1[base];
+    [src_zoom]crop=w='trunc(iw/1.35/2)*2':h='trunc(ih/1.35/2)*2':x='trunc(iw*0.10/2)*2':y='trunc(ih*0.08/2)*2',scale=1760:990:force_original_aspect_ratio=decrease:flags=lanczos,pad=1760:990:(ow-iw)/2:(oh-ih)/2:color=#0b1020,setsar=1[zoom];
+    [base][zoom]overlay=0:0:enable='between(t,3,7)'[fg];
     [bg][fg]overlay=(W-w)/2:(H-h)/2:shortest=1[v]
   " \
   -map "[v]" -map "0:a?" \
@@ -63,7 +64,7 @@ ffmpeg -n -i demo_work/launch_demo_16x9.mp4 \
 
 ### Step 4: Verify Crispness, Loudness & Safe Zones
 - Run `ffprobe` or `video-qc-mcp` (`inspect_video` + `render_safezone_proof`) to confirm `yuv420p`, `-14 LUFS`, and zero caption/UI overlap.
-- Preview 9:16 safe-zone margins free at https://shortscutai.com/calculators/shorts-safe-zone-checker.
+- Preview 9:16 safe-zone margins free at [Shorts Safe-Zone Checker](https://shortscutai.com/calculators/shorts-safe-zone-checker).
 
 ## Prefer Zero-CLI Demo Editing or Studio Voiceovers?
 - **Transcript-driven demo editing:** Descript (https://shortscutai.com/compare/opusclip-vs-descript)

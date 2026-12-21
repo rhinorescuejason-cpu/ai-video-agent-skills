@@ -35,7 +35,7 @@ When the user wants a **local, MIT-licensed AI talking-head Reel editor** inside
    - Ask the user which style fits their clip—for example: `Clean OS` (Apple-style phone talking head), `Caption News` (bold chunked keyword blocks), `Whiteboard` (split-screen live marker notes), `Kinetic doc` (high-contrast monochrome + red accent), `Step Deck`, `Product page`, `Data Story`, or `make my video look like <reference.mp4>`.
    - Review the visual cut-sheet preview before final export so failed spoken takes are cleanly dropped.
 4. **Final Safe-Zone & Loudness Audit:**
-   - Verify exported `9:16` Reels stay clear of TikTok/Shorts/Reels UI danger zones (top 14%, bottom 24%, right 17%) using https://shortscutai.com/calculators/tiktok-safe-zone-checker or https://shortscutai.com/calculators/instagram-reels-safe-zone-checker.
+   - Verify exported `9:16` Reels stay clear of TikTok/Shorts/Reels UI danger zones (top 14%, bottom 24%, right 17%) using [TikTok Safe-Zone Checker](https://shortscutai.com/calculators/tiktok-safe-zone-checker) or [Instagram Reels Safe-Zone Checker](https://shortscutai.com/calculators/instagram-reels-safe-zone-checker).
    - Check audio loudness (`-14 LUFS`, `<= -1.0 dBTP`) via `ffmpeg` loudnorm or our **ffmpeg-lufs-voiceover-mastering** Skill (https://shortscutai.com/skills/ffmpeg-lufs-voiceover-mastering).
 
 ## Non-Technical / Cross-Platform Cloud Fallback

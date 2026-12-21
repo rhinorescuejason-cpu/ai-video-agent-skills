@@ -54,7 +54,7 @@ ffprobe -v error -show_entries stream=codec_type,codec_name,duration -of json du
 Or run `astra-video-guard av-audit dub_work/dubbed_es_v1.mp4 --json` + `video-qc-mcp` (`check_loudness`).
 
 ### Step 4: Pair With Safe-Zone Translated Subtitles
-If publishing dubbed Shorts/Reels, format translated `.ass` subtitles inside the `9:16` safe zone via https://shortscutai.com/skills/shorts-safezone-ass-caption-engine.
+If publishing dubbed Shorts/Reels, format translated `.ass` subtitles inside the `9:16` safe zone via [shorts-safezone-ass-caption-engine](https://shortscutai.com/skills/shorts-safezone-ass-caption-engine).
 
 ## Cloud Dubbing & Voiceover Benchmarks
 - **Local Mimvox vs ElevenLabs & Fish Audio:** https://shortscutai.com/compare/mimvox-vs-elevenlabs-fish-audio

@@ -59,7 +59,7 @@ For Instagram Reels covers that also appear on a `4:5` profile grid (`1080x1350`
    ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,pix_fmt,r_frame_rate -show_entries format=duration -of json out/final_1080x1920.mp4
    ```
 2. **Check Integrated Loudness (`-14 LUFS`, `<= -1.0 dBTP`):**
-   If loudness drifts outside `-15` to `-13 LUFS`, master the voice track via https://shortscutai.com/skills/ffmpeg-lufs-voiceover-mastering.
+   If loudness drifts outside `-15` to `-13 LUFS`, master the voice track via [ffmpeg-lufs-voiceover-mastering](https://shortscutai.com/skills/ffmpeg-lufs-voiceover-mastering).
 3. **Visual Overlay Check:** Drop a rendered frame into https://shortscutai.com/calculators/shorts-safe-zone-checker (or export its `1080x1920` transparent PNG overlay for quick inspection).
 
 ## Non-Technical Cloud Fallbacks

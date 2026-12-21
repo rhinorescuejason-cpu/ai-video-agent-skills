@@ -50,9 +50,10 @@ mkdir -p shorts_tutorial_out
 ffmpeg -n -i raw_freefall_demo.mov \
   -filter_complex "
     color=c=#0d1117:s=1080x1920:r=30[bg];
-    [0:v]fps=30,
-      crop=w='if(between(t,4,10),iw/1.45,iw)':h='if(between(t,4,10),ih/1.45,ih)':x='if(between(t,4,10),iw*0.12,0)':y='if(between(t,4,10),ih*0.10,0)',
-      scale=980:552:force_original_aspect_ratio=decrease:flags=lanczos,setsar=1[ui];
+    [0:v]fps=30,split=2[src_base][src_zoom];
+    [src_base]scale=980:552:force_original_aspect_ratio=decrease:flags=lanczos,pad=980:552:(ow-iw)/2:(oh-ih)/2:color=#0d1117,setsar=1[base];
+    [src_zoom]crop=w='trunc(iw/1.45/2)*2':h='trunc(ih/1.45/2)*2':x='trunc(iw*0.12/2)*2':y='trunc(ih*0.10/2)*2',scale=980:552:force_original_aspect_ratio=decrease:flags=lanczos,pad=980:552:(ow-iw)/2:(oh-ih)/2:color=#0d1117,setsar=1[zoom];
+    [base][zoom]overlay=0:0:enable='between(t,4,10)'[ui];
     [bg][ui]overlay=(W-w)/2:430:shortest=1[v]
   " \
   -map "[v]" -map "0:a?" \
