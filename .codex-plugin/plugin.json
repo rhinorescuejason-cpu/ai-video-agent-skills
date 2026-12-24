@@ -1,7 +1,7 @@
 {
   "name": "ai-video-agent-skills",
-  "version": "1.4.0",
-  "description": "40 MIT-licensed Agent Skills for local FFmpeg loudness mastering, Whisper/WhisperX captions, JEPA keyframes, NLE EDL/FCPXML handoff, and YouTube Shorts / Reels / X video packaging.",
+  "version": "1.4.1",
+  "description": "41 MIT-licensed Agent Skills for local FFmpeg loudness mastering, AutoClip & Editroom MCP workflows, Whisper/WhisperX captions, JEPA keyframes, NLE EDL/FCPXML handoff, and YouTube Shorts / Reels / X packaging.",
   "author": {
     "name": "ShortsCutAI",
     "url": "https://shortscutai.com"
@@ -24,8 +24,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "AI Video Agent Skills",
-    "shortDescription": "40 MIT Agent Skills for local FFmpeg, Whisper, and Shorts video workflows",
-    "longDescription": "40 free MIT-licensed Agent Skills (skills/*/SKILL.md) for local video production: two-pass FFmpeg -14 LUFS loudness mastering, Faster-Whisper and WhisperX captioning and silence cutting, 9:16 safe-zone ASS captions, JEPA keyframe routing, DaVinci Resolve and Premiere Pro EDL/FCPXML handoff, and YouTube Shorts, Instagram Reels, and X native video packaging.",
+    "shortDescription": "41 MIT Agent Skills for local FFmpeg, Whisper, AutoClip, and Shorts video workflows",
+    "longDescription": "41 free MIT-licensed Agent Skills (skills/*/SKILL.md) for local video production: two-pass FFmpeg -14 LUFS loudness mastering, AutoClip & Editroom local MCP editing, Faster-Whisper and WhisperX captioning and silence cutting, 9:16 safe-zone ASS captions, JEPA keyframe routing, DaVinci Resolve and Premiere Pro EDL/FCPXML handoff, and YouTube Shorts, Instagram Reels, and X native video packaging.",
     "developerName": "ShortsCutAI",
     "category": "Productivity",
     "capabilities": [
