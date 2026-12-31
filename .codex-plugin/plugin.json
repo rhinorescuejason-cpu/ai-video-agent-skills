@@ -1,7 +1,7 @@
 {
   "name": "ai-video-agent-skills",
-  "version": "1.4.2",
-  "description": "43 MIT-licensed Agent Skills for local FFmpeg loudness mastering, AutoClip & Editroom MCP workflows, Claude Code split-screen & 3D Remotion Shorts, Whisper/WhisperX captions, JEPA keyframes, NLE EDL/FCPXML handoff, and YouTube Shorts / Reels / X packaging.",
+  "version": "1.4.3",
+  "description": "45 MIT-licensed Agent Skills for local FFmpeg loudness mastering, DeepFilterNet denoise & PySceneDetect cuts, Kokoro-82M laptop TTS, AutoClip & Editroom MCP workflows, Whisper/WhisperX captions, JEPA keyframes, NLE EDL/FCPXML handoff, and YouTube Shorts / Reels / X packaging.",
   "author": {
     "name": "ShortsCutAI",
     "url": "https://shortscutai.com"
@@ -24,8 +24,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "AI Video Agent Skills",
-    "shortDescription": "43 MIT Agent Skills for local FFmpeg, Whisper, AutoClip, Remotion, and Shorts video workflows",
-    "longDescription": "43 free MIT-licensed Agent Skills (skills/*/SKILL.md) for local video production: two-pass FFmpeg -14 LUFS loudness mastering, AutoClip & Editroom local MCP editing, Claude Code split-screen and Three.js+Remotion 3D story Shorts, Faster-Whisper and WhisperX captioning and silence cutting, 9:16 safe-zone ASS captions, JEPA keyframe routing, DaVinci Resolve and Premiere Pro EDL/FCPXML handoff, and YouTube Shorts, Instagram Reels, and X native video packaging.",
+    "shortDescription": "45 MIT Agent Skills for local FFmpeg, Kokoro TTS, DeepFilterNet, Whisper, AutoClip, and Shorts workflows",
+    "longDescription": "45 free MIT-licensed Agent Skills (skills/*/SKILL.md) for local video production: two-pass FFmpeg -14 LUFS loudness mastering, DeepFilterNet 48 kHz voice denoising, PySceneDetect cut prep, Kokoro-82M laptop voiceovers, AutoClip & Editroom local MCP editing, Claude Code split-screen and Three.js+Remotion 3D story Shorts, Faster-Whisper and WhisperX captioning, 9:16 safe-zone ASS captions, JEPA keyframe routing, DaVinci Resolve and Premiere Pro EDL/FCPXML handoff, and YouTube Shorts, Instagram Reels, and X native video packaging.",
     "developerName": "ShortsCutAI",
     "category": "Productivity",
     "capabilities": [
