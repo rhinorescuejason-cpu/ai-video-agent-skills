@@ -1,7 +1,7 @@
 {
   "name": "ai-video-agent-skills",
-  "version": "1.4.3",
-  "description": "45 MIT-licensed Agent Skills for local FFmpeg loudness mastering, DeepFilterNet denoise & PySceneDetect cuts, Kokoro-82M laptop TTS, AutoClip & Editroom MCP workflows, Whisper/WhisperX captions, JEPA keyframes, NLE EDL/FCPXML handoff, and YouTube Shorts / Reels / X packaging.",
+  "version": "1.4.4",
+  "description": "47 MIT-licensed Agent Skills for local FFmpeg loudness mastering, 133-template Three.js/Canvas explainers, 150-shot Remotion promos, DeepFilterNet denoise & PySceneDetect cuts, Kokoro-82M laptop TTS, AutoClip & Editroom MCP workflows, Whisper/WhisperX captions, JEPA keyframes, NLE EDL/FCPXML handoff, and YouTube Shorts / Reels / X packaging.",
   "author": {
     "name": "ShortsCutAI",
     "url": "https://shortscutai.com"
@@ -24,8 +24,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "AI Video Agent Skills",
-    "shortDescription": "45 MIT Agent Skills for local FFmpeg, Kokoro TTS, DeepFilterNet, Whisper, AutoClip, and Shorts workflows",
-    "longDescription": "45 free MIT-licensed Agent Skills (skills/*/SKILL.md) for local video production: two-pass FFmpeg -14 LUFS loudness mastering, DeepFilterNet 48 kHz voice denoising, PySceneDetect cut prep, Kokoro-82M laptop voiceovers, AutoClip & Editroom local MCP editing, Claude Code split-screen and Three.js+Remotion 3D story Shorts, Faster-Whisper and WhisperX captioning, 9:16 safe-zone ASS captions, JEPA keyframe routing, DaVinci Resolve and Premiere Pro EDL/FCPXML handoff, and YouTube Shorts, Instagram Reels, and X native video packaging.",
+    "shortDescription": "47 MIT Agent Skills for local FFmpeg, Explainer Video, Shotcraft Remotion, Kokoro TTS, Whisper, and Shorts workflows",
+    "longDescription": "47 free MIT-licensed Agent Skills (skills/*/SKILL.md) for local video production: two-pass FFmpeg -14 LUFS loudness mastering, 133-template Three.js/WebGL/Canvas explainers, 150-shot Remotion product promos, DeepFilterNet 48 kHz voice denoising, PySceneDetect cut prep, Kokoro-82M laptop voiceovers, AutoClip & Editroom local MCP editing, Claude Code split-screen and Three.js+Remotion 3D story Shorts, Faster-Whisper and WhisperX captioning, 9:16 safe-zone ASS captions, JEPA keyframe routing, DaVinci Resolve and Premiere Pro EDL/FCPXML handoff, and YouTube Shorts, Instagram Reels, and X native video packaging.",
     "developerName": "ShortsCutAI",
     "category": "Productivity",
     "capabilities": [
